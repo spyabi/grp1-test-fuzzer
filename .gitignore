@@ -1,0 +1,5 @@
+__pycache__
+.venv
+findings/*
+.coverage_buggy_json
+logs
